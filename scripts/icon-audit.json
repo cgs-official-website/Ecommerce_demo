@@ -1,0 +1,3096 @@
+[
+ {
+  "name": "addFiles",
+  "w": 64,
+  "h": 64,
+  "ink": 4862,
+  "bbox": [
+   15,
+   3,
+   112,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.297
+ },
+ {
+  "name": "alarmClock",
+  "w": 64,
+  "h": 64,
+  "ink": 4849,
+  "bbox": [
+   8,
+   3,
+   118,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.296
+ },
+ {
+  "name": "amazonPay",
+  "w": 24,
+  "h": 24,
+  "ink": 2010,
+  "bbox": [
+   10,
+   34,
+   117,
+   93
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.123
+ },
+ {
+  "name": "android",
+  "w": 24,
+  "h": 24,
+  "ink": 4141,
+  "bbox": [
+   10,
+   33,
+   117,
+   93
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.253
+ },
+ {
+  "name": "appleMusic",
+  "w": 24,
+  "h": 24,
+  "ink": 7712,
+  "bbox": [
+   16,
+   16,
+   111,
+   111
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.471
+ },
+ {
+  "name": "applePay",
+  "w": 24,
+  "h": 24,
+  "ink": 1546,
+  "bbox": [
+   10,
+   39,
+   117,
+   88
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.094
+ },
+ {
+  "name": "appStore",
+  "w": 24,
+  "h": 24,
+  "ink": 3984,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.243
+ },
+ {
+  "name": "archive",
+  "w": 64,
+  "h": 64,
+  "ink": 5990,
+  "bbox": [
+   3,
+   8,
+   124,
+   119
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.366
+ },
+ {
+  "name": "arcBrowser",
+  "w": 24,
+  "h": 24,
+  "ink": 5759,
+  "bbox": [
+   10,
+   19,
+   117,
+   108
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.352
+ },
+ {
+  "name": "arrowAllDirection",
+  "w": 25,
+  "h": 25,
+  "ink": 2236,
+  "bbox": [
+   12,
+   12,
+   114,
+   115
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.136
+ },
+ {
+  "name": "arrowDown",
+  "w": 64,
+  "h": 64,
+  "ink": 2149,
+  "bbox": [
+   17,
+   11,
+   110,
+   116
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.131
+ },
+ {
+  "name": "arrowLeft",
+  "w": 25,
+  "h": 25,
+  "ink": 1406,
+  "bbox": [
+   18,
+   29,
+   107,
+   98
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.086
+ },
+ {
+  "name": "arrowRight",
+  "w": 25,
+  "h": 25,
+  "ink": 1445,
+  "bbox": [
+   18,
+   29,
+   107,
+   98
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.088
+ },
+ {
+  "name": "arrowUp",
+  "w": 64,
+  "h": 64,
+  "ink": 2152,
+  "bbox": [
+   17,
+   11,
+   110,
+   116
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.131
+ },
+ {
+  "name": "badgeDecagramPercent",
+  "w": 24,
+  "h": 24,
+  "ink": 3750,
+  "bbox": [
+   11,
+   9,
+   115,
+   118
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.229
+ },
+ {
+  "name": "barChartDollar",
+  "w": 24,
+  "h": 24,
+  "ink": 4338,
+  "bbox": [
+   17,
+   10,
+   110,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.265
+ },
+ {
+  "name": "basketShopping3",
+  "w": 24,
+  "h": 24,
+  "ink": 3553,
+  "bbox": [
+   10,
+   10,
+   117,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.217
+ },
+ {
+  "name": "behance",
+  "w": 24,
+  "h": 24,
+  "ink": 4441,
+  "bbox": [
+   10,
+   30,
+   117,
+   97
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.271
+ },
+ {
+  "name": "behanceOriginal",
+  "w": 64,
+  "h": 64,
+  "ink": 5862,
+  "bbox": [
+   2,
+   24,
+   125,
+   102
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.358
+ },
+ {
+  "name": "bell1",
+  "w": 24,
+  "h": 24,
+  "ink": 2736,
+  "bbox": [
+   19,
+   10,
+   108,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.167
+ },
+ {
+  "name": "bitbucket",
+  "w": 24,
+  "h": 24,
+  "ink": 6618,
+  "bbox": [
+   17,
+   10,
+   110,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.404
+ },
+ {
+  "name": "bookmark",
+  "w": 64,
+  "h": 64,
+  "ink": 3572,
+  "bbox": [
+   24,
+   3,
+   104,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.218
+ },
+ {
+  "name": "bookmark1",
+  "w": 25,
+  "h": 25,
+  "ink": 2871,
+  "bbox": [
+   25,
+   11,
+   102,
+   113
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.175
+ },
+ {
+  "name": "book1",
+  "w": 24,
+  "h": 24,
+  "ink": 4379,
+  "bbox": [
+   24,
+   10,
+   103,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.267
+ },
+ {
+  "name": "boxClosed",
+  "w": 24,
+  "h": 24,
+  "ink": 3590,
+  "bbox": [
+   17,
+   20,
+   110,
+   113
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.219
+ },
+ {
+  "name": "boxGift1",
+  "w": 24,
+  "h": 24,
+  "ink": 3913,
+  "bbox": [
+   20,
+   10,
+   114,
+   113
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.239
+ },
+ {
+  "name": "briefcase",
+  "w": 64,
+  "h": 64,
+  "ink": 4552,
+  "bbox": [
+   3,
+   4,
+   124,
+   123
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.278
+ },
+ {
+  "name": "calendar",
+  "w": 64,
+  "h": 64,
+  "ink": 5986,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.365
+ },
+ {
+  "name": "calendarDays",
+  "w": 24,
+  "h": 24,
+  "ink": 4052,
+  "bbox": [
+   17,
+   10,
+   110,
+   113
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.247
+ },
+ {
+  "name": "camera",
+  "w": 64,
+  "h": 64,
+  "ink": 4613,
+  "bbox": [
+   3,
+   20,
+   124,
+   107
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.282
+ },
+ {
+  "name": "cart",
+  "w": 64,
+  "h": 64,
+  "ink": 3875,
+  "bbox": [
+   7,
+   3,
+   120,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.237
+ },
+ {
+  "name": "cartFull",
+  "w": 64,
+  "h": 64,
+  "ink": 5061,
+  "bbox": [
+   7,
+   3,
+   120,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.309
+ },
+ {
+  "name": "car2",
+  "w": 24,
+  "h": 24,
+  "ink": 4271,
+  "bbox": [
+   10,
+   10,
+   117,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.261
+ },
+ {
+  "name": "certificate",
+  "w": 64,
+  "h": 64,
+  "ink": 6169,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.377
+ },
+ {
+  "name": "chatBubble2",
+  "w": 24,
+  "h": 24,
+  "ink": 2557,
+  "bbox": [
+   25,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.156
+ },
+ {
+  "name": "checkmark",
+  "w": 64,
+  "h": 64,
+  "ink": 1532,
+  "bbox": [
+   5,
+   25,
+   122,
+   102
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.094
+ },
+ {
+  "name": "checkmarkCircle",
+  "w": 64,
+  "h": 64,
+  "ink": 4104,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.25
+ },
+ {
+  "name": "checkBox",
+  "w": 64,
+  "h": 64,
+  "ink": 4449,
+  "bbox": [
+   3,
+   10,
+   124,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.272
+ },
+ {
+  "name": "chevronDown",
+  "w": 24,
+  "h": 24,
+  "ink": 891,
+  "bbox": [
+   28,
+   47,
+   103,
+   88
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.054
+ },
+ {
+  "name": "chevronLeft",
+  "w": 24,
+  "h": 24,
+  "ink": 924,
+  "bbox": [
+   41,
+   26,
+   82,
+   101
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.056
+ },
+ {
+  "name": "chevronRight",
+  "w": 64,
+  "h": 64,
+  "ink": 1357,
+  "bbox": [
+   36,
+   13,
+   90,
+   114
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.083
+ },
+ {
+  "name": "chevronUp",
+  "w": 24,
+  "h": 24,
+  "ink": 893,
+  "bbox": [
+   28,
+   39,
+   103,
+   80
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.055
+ },
+ {
+  "name": "chrome",
+  "w": 24,
+  "h": 24,
+  "ink": 8107,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.495
+ },
+ {
+  "name": "circleMinus",
+  "w": 64,
+  "h": 64,
+  "ink": 3965,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.242
+ },
+ {
+  "name": "circlePlus",
+  "w": 64,
+  "h": 64,
+  "ink": 4345,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.265
+ },
+ {
+  "name": "clipboard",
+  "w": 24,
+  "h": 24,
+  "ink": 3200,
+  "bbox": [
+   24,
+   10,
+   104,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.195
+ },
+ {
+  "name": "close",
+  "w": 64,
+  "h": 64,
+  "ink": 3168,
+  "bbox": [
+   7,
+   7,
+   120,
+   120
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.193
+ },
+ {
+  "name": "cog",
+  "w": 64,
+  "h": 64,
+  "ink": 5683,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.347
+ },
+ {
+  "name": "comments",
+  "w": 64,
+  "h": 64,
+  "ink": 5170,
+  "bbox": [
+   3,
+   15,
+   124,
+   112
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.316
+ },
+ {
+  "name": "comment1",
+  "w": 24,
+  "h": 24,
+  "ink": 2839,
+  "bbox": [
+   13,
+   13,
+   114,
+   115
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.173
+ },
+ {
+  "name": "compass",
+  "w": 64,
+  "h": 64,
+  "ink": 3454,
+  "bbox": [
+   15,
+   3,
+   112,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.211
+ },
+ {
+  "name": "creditCards",
+  "w": 64,
+  "h": 64,
+  "ink": 6454,
+  "bbox": [
+   3,
+   13,
+   124,
+   114
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.394
+ },
+ {
+  "name": "crown",
+  "w": 64,
+  "h": 64,
+  "ink": 5015,
+  "bbox": [
+   3,
+   10,
+   124,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.306
+ },
+ {
+  "name": "crown3",
+  "w": 24,
+  "h": 24,
+  "ink": 3711,
+  "bbox": [
+   10,
+   20,
+   117,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.227
+ },
+ {
+  "name": "discord",
+  "w": 24,
+  "h": 24,
+  "ink": 6438,
+  "bbox": [
+   10,
+   22,
+   117,
+   104
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.393
+ },
+ {
+  "name": "discordChat",
+  "w": 24,
+  "h": 24,
+  "ink": 7128,
+  "bbox": [
+   17,
+   10,
+   110,
+   116
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.435
+ },
+ {
+  "name": "display",
+  "w": 64,
+  "h": 64,
+  "ink": 3922,
+  "bbox": [
+   3,
+   18,
+   124,
+   109
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.239
+ },
+ {
+  "name": "dress",
+  "w": 24,
+  "h": 24,
+  "ink": 7656,
+  "bbox": [
+   21,
+   10,
+   106,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.467
+ },
+ {
+  "name": "dollar",
+  "w": 25,
+  "h": 25,
+  "ink": 1881,
+  "bbox": [
+   38,
+   11,
+   87,
+   113
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.115
+ },
+ {
+  "name": "download",
+  "w": 64,
+  "h": 64,
+  "ink": 3254,
+  "bbox": [
+   3,
+   5,
+   124,
+   122
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.199
+ },
+ {
+  "name": "dribbble",
+  "w": 24,
+  "h": 24,
+  "ink": 1364,
+  "bbox": [
+   10,
+   51,
+   117,
+   76
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.083
+ },
+ {
+  "name": "dumbbell",
+  "w": 64,
+  "h": 64,
+  "ink": 2234,
+  "bbox": [
+   1,
+   44,
+   126,
+   83
+  ],
+  "edgeTouch": true,
+  "fillRatio": 0.136
+ },
+ {
+  "name": "shoe",
+  "w": 24,
+  "h": 24,
+  "ink": 5219,
+  "bbox": [
+   13,
+   18,
+   116,
+   114
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.319
+ },
+ {
+  "name": "sofa",
+  "w": 24,
+  "h": 24,
+  "ink": 5619,
+  "bbox": [
+   16,
+   16,
+   111,
+   111
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.343
+ },
+ {
+  "name": "dashboard",
+  "w": 24,
+  "h": 24,
+  "ink": 4385,
+  "bbox": [
+   17,
+   17,
+   111,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.268
+ },
+ {
+  "name": "pieChart2",
+  "w": 24,
+  "h": 24,
+  "ink": 3875,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.237
+ },
+ {
+  "name": "emptyFile",
+  "w": 64,
+  "h": 64,
+  "ink": 4135,
+  "bbox": [
+   16,
+   3,
+   110,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.252
+ },
+ {
+  "name": "envelope",
+  "w": 64,
+  "h": 64,
+  "ink": 4965,
+  "bbox": [
+   3,
+   19,
+   124,
+   109
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.303
+ },
+ {
+  "name": "envelope1",
+  "w": 24,
+  "h": 24,
+  "ink": 3746,
+  "bbox": [
+   10,
+   24,
+   117,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.229
+ },
+ {
+  "name": "exit",
+  "w": 25,
+  "h": 25,
+  "ink": 2748,
+  "bbox": [
+   18,
+   12,
+   101,
+   115
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.168
+ },
+ {
+  "name": "expandArrow1",
+  "w": 24,
+  "h": 24,
+  "ink": 3490,
+  "bbox": [
+   19,
+   17,
+   112,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.213
+ },
+ {
+  "name": "eye",
+  "w": 24,
+  "h": 24,
+  "ink": 3389,
+  "bbox": [
+   10,
+   24,
+   117,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.207
+ },
+ {
+  "name": "facebook",
+  "w": 24,
+  "h": 24,
+  "ink": 7182,
+  "bbox": [
+   10,
+   13,
+   117,
+   119
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.438
+ },
+ {
+  "name": "facebookFill",
+  "w": 64,
+  "h": 64,
+  "ink": 5058,
+  "bbox": [
+   27,
+   2,
+   99,
+   125
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.309
+ },
+ {
+  "name": "fileQuestion",
+  "w": 24,
+  "h": 24,
+  "ink": 3021,
+  "bbox": [
+   24,
+   10,
+   105,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.184
+ },
+ {
+  "name": "firefoxOriginal",
+  "w": 64,
+  "h": 64,
+  "ink": 8484,
+  "bbox": [
+   3,
+   2,
+   124,
+   125
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.518
+ },
+ {
+  "name": "flag",
+  "w": 64,
+  "h": 64,
+  "ink": 2880,
+  "bbox": [
+   23,
+   3,
+   104,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.176
+ },
+ {
+  "name": "folder",
+  "w": 64,
+  "h": 64,
+  "ink": 4421,
+  "bbox": [
+   3,
+   13,
+   124,
+   115
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.27
+ },
+ {
+  "name": "game",
+  "w": 64,
+  "h": 64,
+  "ink": 4538,
+  "bbox": [
+   3,
+   8,
+   124,
+   119
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.277
+ },
+ {
+  "name": "gear1",
+  "w": 24,
+  "h": 24,
+  "ink": 3951,
+  "bbox": [
+   12,
+   14,
+   115,
+   120
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.241
+ },
+ {
+  "name": "gemini",
+  "w": 24,
+  "h": 24,
+  "ink": 2911,
+  "bbox": [
+   11,
+   11,
+   116,
+   116
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.178
+ },
+ {
+  "name": "gift",
+  "w": 64,
+  "h": 64,
+  "ink": 5461,
+  "bbox": [
+   9,
+   3,
+   118,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.333
+ },
+ {
+  "name": "github",
+  "w": 24,
+  "h": 24,
+  "ink": 5077,
+  "bbox": [
+   10,
+   12,
+   117,
+   115
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.31
+ },
+ {
+  "name": "githubOriginal",
+  "w": 64,
+  "h": 64,
+  "ink": 6838,
+  "bbox": [
+   2,
+   3,
+   125,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.417
+ },
+ {
+  "name": "globe1",
+  "w": 24,
+  "h": 24,
+  "ink": 5667,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.346
+ },
+ {
+  "name": "googlePay",
+  "w": 24,
+  "h": 24,
+  "ink": 1518,
+  "bbox": [
+   11,
+   42,
+   117,
+   85
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.093
+ },
+ {
+  "name": "grid",
+  "w": 64,
+  "h": 64,
+  "ink": 5582,
+  "bbox": [
+   3,
+   10,
+   124,
+   116
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.341
+ },
+ {
+  "name": "headphone",
+  "w": 64,
+  "h": 64,
+  "ink": 3357,
+  "bbox": [
+   3,
+   18,
+   124,
+   109
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.205
+ },
+ {
+  "name": "headphone1",
+  "w": 24,
+  "h": 24,
+  "ink": 2954,
+  "bbox": [
+   17,
+   17,
+   110,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.18
+ },
+ {
+  "name": "heart",
+  "w": 24,
+  "h": 24,
+  "ink": 2551,
+  "bbox": [
+   10,
+   16,
+   117,
+   108
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.156
+ },
+ {
+  "name": "heartFill",
+  "w": 64,
+  "h": 64,
+  "ink": 8524,
+  "bbox": [
+   6,
+   12,
+   121,
+   115
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.52
+ },
+ {
+  "name": "help",
+  "w": 64,
+  "h": 64,
+  "ink": 1497,
+  "bbox": [
+   35,
+   7,
+   91,
+   120
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.091
+ },
+ {
+  "name": "home",
+  "w": 64,
+  "h": 64,
+  "ink": 4465,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.273
+ },
+ {
+  "name": "home2",
+  "w": 24,
+  "h": 24,
+  "ink": 3000,
+  "bbox": [
+   17,
+   17,
+   110,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.183
+ },
+ {
+  "name": "hospital",
+  "w": 64,
+  "h": 64,
+  "ink": 4775,
+  "bbox": [
+   13,
+   3,
+   114,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.291
+ },
+ {
+  "name": "hourglass",
+  "w": 24,
+  "h": 24,
+  "ink": 3452,
+  "bbox": [
+   17,
+   17,
+   110,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.211
+ },
+ {
+  "name": "idCard",
+  "w": 24,
+  "h": 24,
+  "ink": 4085,
+  "bbox": [
+   10,
+   24,
+   117,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.249
+ },
+ {
+  "name": "inbox",
+  "w": 64,
+  "h": 64,
+  "ink": 3496,
+  "bbox": [
+   3,
+   10,
+   124,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.213
+ },
+ {
+  "name": "info",
+  "w": 25,
+  "h": 25,
+  "ink": 549,
+  "bbox": [
+   51,
+   39,
+   66,
+   100
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.034
+ },
+ {
+  "name": "information",
+  "w": 64,
+  "h": 64,
+  "ink": 1464,
+  "bbox": [
+   42,
+   11,
+   85,
+   121
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.089
+ },
+ {
+  "name": "instagram",
+  "w": 24,
+  "h": 24,
+  "ink": 5304,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.324
+ },
+ {
+  "name": "instagramFill",
+  "w": 64,
+  "h": 64,
+  "ink": 12915,
+  "bbox": [
+   2,
+   2,
+   125,
+   125
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.788
+ },
+ {
+  "name": "key1",
+  "w": 24,
+  "h": 24,
+  "ink": 2066,
+  "bbox": [
+   21,
+   17,
+   106,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.126
+ },
+ {
+  "name": "labelDollar2",
+  "w": 24,
+  "h": 24,
+  "ink": 3622,
+  "bbox": [
+   24,
+   5,
+   103,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.221
+ },
+ {
+  "name": "laptop",
+  "w": 64,
+  "h": 64,
+  "ink": 4715,
+  "bbox": [
+   3,
+   12,
+   124,
+   115
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.288
+ },
+ {
+  "name": "laptop2",
+  "w": 24,
+  "h": 24,
+  "ink": 3163,
+  "bbox": [
+   10,
+   24,
+   117,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.193
+ },
+ {
+  "name": "laptopPhone",
+  "w": 24,
+  "h": 24,
+  "ink": 3580,
+  "bbox": [
+   12,
+   17,
+   110,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.219
+ },
+ {
+  "name": "leaf",
+  "w": 64,
+  "h": 64,
+  "ink": 4361,
+  "bbox": [
+   3,
+   4,
+   124,
+   123
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.266
+ },
+ {
+  "name": "license",
+  "w": 64,
+  "h": 64,
+  "ink": 5303,
+  "bbox": [
+   3,
+   22,
+   124,
+   105
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.324
+ },
+ {
+  "name": "line",
+  "w": 24,
+  "h": 24,
+  "ink": 6752,
+  "bbox": [
+   10,
+   13,
+   117,
+   114
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.412
+ },
+ {
+  "name": "link",
+  "w": 64,
+  "h": 64,
+  "ink": 3526,
+  "bbox": [
+   3,
+   3,
+   123,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.215
+ },
+ {
+  "name": "linkedin",
+  "w": 24,
+  "h": 24,
+  "ink": 7021,
+  "bbox": [
+   16,
+   16,
+   111,
+   111
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.429
+ },
+ {
+  "name": "linkedinOriginal",
+  "w": 64,
+  "h": 64,
+  "ink": 11684,
+  "bbox": [
+   2,
+   2,
+   125,
+   125
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.713
+ },
+ {
+  "name": "list",
+  "w": 64,
+  "h": 64,
+  "ink": 3221,
+  "bbox": [
+   7,
+   19,
+   125,
+   108
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.197
+ },
+ {
+  "name": "locationArrowRight",
+  "w": 25,
+  "h": 25,
+  "ink": 2299,
+  "bbox": [
+   16,
+   17,
+   110,
+   111
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.14
+ },
+ {
+  "name": "lock",
+  "w": 64,
+  "h": 64,
+  "ink": 4541,
+  "bbox": [
+   13,
+   4,
+   114,
+   123
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.277
+ },
+ {
+  "name": "map",
+  "w": 64,
+  "h": 64,
+  "ink": 5543,
+  "bbox": [
+   3,
+   9,
+   124,
+   118
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.338
+ },
+ {
+  "name": "mapPin5",
+  "w": 25,
+  "h": 25,
+  "ink": 1653,
+  "bbox": [
+   36,
+   14,
+   91,
+   116
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.101
+ },
+ {
+  "name": "mastercard",
+  "w": 24,
+  "h": 24,
+  "ink": 5035,
+  "bbox": [
+   10,
+   32,
+   117,
+   95
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.307
+ },
+ {
+  "name": "medium",
+  "w": 24,
+  "h": 24,
+  "ink": 6379,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.389
+ },
+ {
+  "name": "menu",
+  "w": 64,
+  "h": 64,
+  "ink": 3601,
+  "bbox": [
+   3,
+   25,
+   124,
+   102
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.22
+ },
+ {
+  "name": "menuHamburger1",
+  "w": 24,
+  "h": 24,
+  "ink": 2232,
+  "bbox": [
+   19,
+   28,
+   112,
+   99
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.136
+ },
+ {
+  "name": "message2Question",
+  "w": 24,
+  "h": 24,
+  "ink": 3585,
+  "bbox": [
+   13,
+   20,
+   114,
+   119
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.219
+ },
+ {
+  "name": "microsoft",
+  "w": 24,
+  "h": 24,
+  "ink": 8464,
+  "bbox": [
+   16,
+   16,
+   111,
+   111
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.517
+ },
+ {
+  "name": "minus",
+  "w": 24,
+  "h": 24,
+  "ink": 572,
+  "bbox": [
+   28,
+   60,
+   99,
+   67
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.035
+ },
+ {
+  "name": "minusCircle",
+  "w": 24,
+  "h": 24,
+  "ink": 3099,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.189
+ },
+ {
+  "name": "mobile",
+  "w": 64,
+  "h": 64,
+  "ink": 3687,
+  "bbox": [
+   26,
+   3,
+   101,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.225
+ },
+ {
+  "name": "moneyLocation",
+  "w": 64,
+  "h": 64,
+  "ink": 4089,
+  "bbox": [
+   13,
+   2,
+   114,
+   123
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.25
+ },
+ {
+  "name": "moneyProtection",
+  "w": 64,
+  "h": 64,
+  "ink": 4681,
+  "bbox": [
+   13,
+   3,
+   114,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.286
+ },
+ {
+  "name": "monitor",
+  "w": 24,
+  "h": 24,
+  "ink": 3080,
+  "bbox": [
+   10,
+   22,
+   117,
+   105
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.188
+ },
+ {
+  "name": "moonHalfRight5",
+  "w": 25,
+  "h": 25,
+  "ink": 2707,
+  "bbox": [
+   12,
+   14,
+   112,
+   115
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.165
+ },
+ {
+  "name": "more",
+  "w": 64,
+  "h": 64,
+  "ink": 1932,
+  "bbox": [
+   1,
+   49,
+   126,
+   78
+  ],
+  "edgeTouch": true,
+  "fillRatio": 0.118
+ },
+ {
+  "name": "moreAlt",
+  "w": 64,
+  "h": 64,
+  "ink": 2514,
+  "bbox": [
+   5,
+   48,
+   122,
+   79
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.153
+ },
+ {
+  "name": "music",
+  "w": 24,
+  "h": 24,
+  "ink": 3282,
+  "bbox": [
+   13,
+   17,
+   113,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.2
+ },
+ {
+  "name": "notebook1",
+  "w": 24,
+  "h": 24,
+  "ink": 3300,
+  "bbox": [
+   13,
+   10,
+   103,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.201
+ },
+ {
+  "name": "package",
+  "w": 64,
+  "h": 64,
+  "ink": 5304,
+  "bbox": [
+   3,
+   5,
+   124,
+   122
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.324
+ },
+ {
+  "name": "paperclip",
+  "w": 64,
+  "h": 64,
+  "ink": 4199,
+  "bbox": [
+   29,
+   3,
+   99,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.256
+ },
+ {
+  "name": "paypal",
+  "w": 24,
+  "h": 24,
+  "ink": 6507,
+  "bbox": [
+   19,
+   10,
+   108,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.397
+ },
+ {
+  "name": "pencil",
+  "w": 64,
+  "h": 64,
+  "ink": 3420,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.209
+ },
+ {
+  "name": "phone",
+  "w": 24,
+  "h": 24,
+  "ink": 2860,
+  "bbox": [
+   30,
+   10,
+   97,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.175
+ },
+ {
+  "name": "phoneSet",
+  "w": 64,
+  "h": 64,
+  "ink": 6228,
+  "bbox": [
+   7,
+   3,
+   120,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.38
+ },
+ {
+  "name": "pinterest",
+  "w": 24,
+  "h": 24,
+  "ink": 6705,
+  "bbox": [
+   12,
+   10,
+   115,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.409
+ },
+ {
+  "name": "plus",
+  "w": 24,
+  "h": 24,
+  "ink": 1080,
+  "bbox": [
+   28,
+   28,
+   99,
+   99
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.066
+ },
+ {
+  "name": "plusCircle",
+  "w": 24,
+  "h": 24,
+  "ink": 3387,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.207
+ },
+ {
+  "name": "printer",
+  "w": 24,
+  "h": 24,
+  "ink": 3789,
+  "bbox": [
+   17,
+   17,
+   110,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.231
+ },
+ {
+  "name": "questionCircle",
+  "w": 64,
+  "h": 64,
+  "ink": 4584,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.28
+ },
+ {
+  "name": "questionMarkCircle",
+  "w": 24,
+  "h": 24,
+  "ink": 3307,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.202
+ },
+ {
+  "name": "reddit",
+  "w": 24,
+  "h": 24,
+  "ink": 6996,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.427
+ },
+ {
+  "name": "refreshCircle1Clockwise",
+  "w": 24,
+  "h": 24,
+  "ink": 2954,
+  "bbox": [
+   6,
+   13,
+   124,
+   114
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.18
+ },
+ {
+  "name": "removeFile",
+  "w": 64,
+  "h": 64,
+  "ink": 4478,
+  "bbox": [
+   16,
+   3,
+   110,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.273
+ },
+ {
+  "name": "restaurant",
+  "w": 64,
+  "h": 64,
+  "ink": 7143,
+  "bbox": [
+   8,
+   3,
+   119,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.436
+ },
+ {
+  "name": "rupee",
+  "w": 25,
+  "h": 25,
+  "ink": 2183,
+  "bbox": [
+   30,
+   18,
+   95,
+   107
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.133
+ },
+ {
+  "name": "save",
+  "w": 64,
+  "h": 64,
+  "ink": 6441,
+  "bbox": [
+   8,
+   3,
+   119,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.393
+ },
+ {
+  "name": "search",
+  "w": 64,
+  "h": 64,
+  "ink": 3438,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.21
+ },
+ {
+  "name": "serviceBell1",
+  "w": 24,
+  "h": 24,
+  "ink": 2492,
+  "bbox": [
+   10,
+   24,
+   117,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.152
+ },
+ {
+  "name": "share2",
+  "w": 25,
+  "h": 25,
+  "ink": 2131,
+  "bbox": [
+   18,
+   16,
+   112,
+   107
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.13
+ },
+ {
+  "name": "shareAlt",
+  "w": 64,
+  "h": 64,
+  "ink": 3394,
+  "bbox": [
+   5,
+   3,
+   122,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.207
+ },
+ {
+  "name": "shield2Check",
+  "w": 24,
+  "h": 24,
+  "ink": 2984,
+  "bbox": [
+   17,
+   11,
+   110,
+   116
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.182
+ },
+ {
+  "name": "shoppingBasket",
+  "w": 64,
+  "h": 64,
+  "ink": 5309,
+  "bbox": [
+   8,
+   3,
+   119,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.324
+ },
+ {
+  "name": "signal",
+  "w": 64,
+  "h": 64,
+  "ink": 4389,
+  "bbox": [
+   1,
+   17,
+   126,
+   110
+  ],
+  "edgeTouch": true,
+  "fillRatio": 0.268
+ },
+ {
+  "name": "signalApp",
+  "w": 24,
+  "h": 24,
+  "ink": 7665,
+  "bbox": [
+   11,
+   10,
+   116,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.468
+ },
+ {
+  "name": "signPostLeft",
+  "w": 25,
+  "h": 25,
+  "ink": 2451,
+  "bbox": [
+   12,
+   13,
+   114,
+   115
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.15
+ },
+ {
+  "name": "skype",
+  "w": 24,
+  "h": 24,
+  "ink": 7303,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.446
+ },
+ {
+  "name": "slack",
+  "w": 24,
+  "h": 24,
+  "ink": 6102,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.372
+ },
+ {
+  "name": "slidersHorizontalSquare2",
+  "w": 24,
+  "h": 24,
+  "ink": 4085,
+  "bbox": [
+   19,
+   17,
+   112,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.249
+ },
+ {
+  "name": "snapchat",
+  "w": 24,
+  "h": 24,
+  "ink": 2429,
+  "bbox": [
+   10,
+   11,
+   117,
+   116
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.148
+ },
+ {
+  "name": "sortAlphaAsc",
+  "w": 64,
+  "h": 64,
+  "ink": 3011,
+  "bbox": [
+   14,
+   3,
+   112,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.184
+ },
+ {
+  "name": "sortAmountAsc",
+  "w": 64,
+  "h": 64,
+  "ink": 2995,
+  "bbox": [
+   3,
+   13,
+   124,
+   114
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.183
+ },
+ {
+  "name": "spinnerArrow",
+  "w": 64,
+  "h": 64,
+  "ink": 3145,
+  "bbox": [
+   9,
+   3,
+   118,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.192
+ },
+ {
+  "name": "spotify",
+  "w": 24,
+  "h": 24,
+  "ink": 7589,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.463
+ },
+ {
+  "name": "spotifyOriginal",
+  "w": 64,
+  "h": 64,
+  "ink": 10240,
+  "bbox": [
+   2,
+   2,
+   125,
+   125
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.625
+ },
+ {
+  "name": "starEmpty",
+  "w": 64,
+  "h": 64,
+  "ink": 2628,
+  "bbox": [
+   1,
+   6,
+   126,
+   121
+  ],
+  "edgeTouch": true,
+  "fillRatio": 0.16
+ },
+ {
+  "name": "starFat",
+  "w": 24,
+  "h": 24,
+  "ink": 2917,
+  "bbox": [
+   11,
+   11,
+   116,
+   112
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.178
+ },
+ {
+  "name": "starFill",
+  "w": 64,
+  "h": 64,
+  "ink": 6589,
+  "bbox": [
+   6,
+   6,
+   121,
+   121
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.402
+ },
+ {
+  "name": "starHalf",
+  "w": 64,
+  "h": 64,
+  "ink": 3488,
+  "bbox": [
+   3,
+   8,
+   124,
+   119
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.213
+ },
+ {
+  "name": "stopwatch",
+  "w": 24,
+  "h": 24,
+  "ink": 2960,
+  "bbox": [
+   17,
+   10,
+   110,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.181
+ },
+ {
+  "name": "sun",
+  "w": 64,
+  "h": 64,
+  "ink": 2786,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.17
+ },
+ {
+  "name": "tag",
+  "w": 64,
+  "h": 64,
+  "ink": 3781,
+  "bbox": [
+   12,
+   1,
+   115,
+   126
+  ],
+  "edgeTouch": true,
+  "fillRatio": 0.231
+ },
+ {
+  "name": "telegram",
+  "w": 24,
+  "h": 24,
+  "ink": 4449,
+  "bbox": [
+   10,
+   19,
+   117,
+   108
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.272
+ },
+ {
+  "name": "telegramOriginal",
+  "w": 64,
+  "h": 64,
+  "ink": 5980,
+  "bbox": [
+   2,
+   12,
+   125,
+   115
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.365
+ },
+ {
+  "name": "textFormatRemove",
+  "w": 24,
+  "h": 24,
+  "ink": 2519,
+  "bbox": [
+   13,
+   24,
+   119,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.154
+ },
+ {
+  "name": "thumbsDown",
+  "w": 64,
+  "h": 64,
+  "ink": 4094,
+  "bbox": [
+   3,
+   6,
+   124,
+   121
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.25
+ },
+ {
+  "name": "thumbsUp",
+  "w": 64,
+  "h": 64,
+  "ink": 4106,
+  "bbox": [
+   3,
+   6,
+   124,
+   121
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.251
+ },
+ {
+  "name": "ticket",
+  "w": 64,
+  "h": 64,
+  "ink": 4317,
+  "bbox": [
+   3,
+   23,
+   124,
+   104
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.263
+ },
+ {
+  "name": "tiktok",
+  "w": 24,
+  "h": 24,
+  "ink": 4256,
+  "bbox": [
+   17,
+   10,
+   110,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.26
+ },
+ {
+  "name": "timer",
+  "w": 64,
+  "h": 64,
+  "ink": 4091,
+  "bbox": [
+   13,
+   3,
+   114,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.25
+ },
+ {
+  "name": "trash3",
+  "w": 24,
+  "h": 24,
+  "ink": 4274,
+  "bbox": [
+   17,
+   10,
+   110,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.261
+ },
+ {
+  "name": "truckDelivery1",
+  "w": 24,
+  "h": 24,
+  "ink": 4184,
+  "bbox": [
+   10,
+   17,
+   121,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.255
+ },
+ {
+  "name": "twitch",
+  "w": 24,
+  "h": 24,
+  "ink": 5070,
+  "bbox": [
+   13,
+   10,
+   114,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.309
+ },
+ {
+  "name": "twitter",
+  "w": 64,
+  "h": 64,
+  "ink": 4178,
+  "bbox": [
+   3,
+   14,
+   124,
+   113
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.255
+ },
+ {
+  "name": "twitterFill",
+  "w": 64,
+  "h": 64,
+  "ink": 7725,
+  "bbox": [
+   2,
+   13,
+   125,
+   115
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.471
+ },
+ {
+  "name": "tShirt",
+  "w": 64,
+  "h": 64,
+  "ink": 3969,
+  "bbox": [
+   3,
+   11,
+   124,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.242
+ },
+ {
+  "name": "unlink",
+  "w": 64,
+  "h": 64,
+  "ink": 4790,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.292
+ },
+ {
+  "name": "upload",
+  "w": 64,
+  "h": 64,
+  "ink": 3270,
+  "bbox": [
+   3,
+   5,
+   124,
+   122
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.2
+ },
+ {
+  "name": "user",
+  "w": 64,
+  "h": 64,
+  "ink": 2858,
+  "bbox": [
+   3,
+   13,
+   124,
+   114
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.174
+ },
+ {
+  "name": "users",
+  "w": 64,
+  "h": 64,
+  "ink": 3180,
+  "bbox": [
+   3,
+   24,
+   124,
+   104
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.194
+ },
+ {
+  "name": "video",
+  "w": 64,
+  "h": 64,
+  "ink": 4263,
+  "bbox": [
+   3,
+   20,
+   124,
+   107
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.26
+ },
+ {
+  "name": "vimeo",
+  "w": 24,
+  "h": 24,
+  "ink": 5142,
+  "bbox": [
+   10,
+   17,
+   117,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.314
+ },
+ {
+  "name": "visa",
+  "w": 24,
+  "h": 24,
+  "ink": 2136,
+  "bbox": [
+   10,
+   46,
+   117,
+   81
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.13
+ },
+ {
+  "name": "wallet",
+  "w": 64,
+  "h": 64,
+  "ink": 4377,
+  "bbox": [
+   2,
+   15,
+   123,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.267
+ },
+ {
+  "name": "warning",
+  "w": 64,
+  "h": 64,
+  "ink": 3489,
+  "bbox": [
+   3,
+   17,
+   124,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.213
+ },
+ {
+  "name": "watchBeat1",
+  "w": 24,
+  "h": 24,
+  "ink": 4015,
+  "bbox": [
+   24,
+   10,
+   103,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.245
+ },
+ {
+  "name": "wechat",
+  "w": 24,
+  "h": 24,
+  "ink": 5741,
+  "bbox": [
+   10,
+   21,
+   117,
+   106
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.35
+ },
+ {
+  "name": "whatsapp",
+  "w": 24,
+  "h": 24,
+  "ink": 4205,
+  "bbox": [
+   11,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.257
+ },
+ {
+  "name": "windows",
+  "w": 24,
+  "h": 24,
+  "ink": 9059,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.553
+ },
+ {
+  "name": "world",
+  "w": 64,
+  "h": 64,
+  "ink": 8482,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.518
+ },
+ {
+  "name": "youtube",
+  "w": 24,
+  "h": 24,
+  "ink": 7229,
+  "bbox": [
+   10,
+   26,
+   117,
+   101
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.441
+ },
+ {
+  "name": "zoom",
+  "w": 24,
+  "h": 24,
+  "ink": 2782,
+  "bbox": [
+   10,
+   35,
+   117,
+   92
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.17
+ },
+ {
+  "name": "bike",
+  "w": 24,
+  "h": 24,
+  "ink": 3001,
+  "bbox": [
+   10,
+   17,
+   117,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.183
+ },
+ {
+  "name": "bulb4",
+  "w": 24,
+  "h": 24,
+  "ink": 3219,
+  "bbox": [
+   9,
+   10,
+   123,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.196
+ },
+ {
+  "name": "brush2",
+  "w": 24,
+  "h": 24,
+  "ink": 2514,
+  "bbox": [
+   10,
+   16,
+   117,
+   111
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.153
+ },
+ {
+  "name": "basketball",
+  "w": 64,
+  "h": 64,
+  "ink": 6501,
+  "bbox": [
+   3,
+   3,
+   124,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.397
+ },
+ {
+  "name": "chefHat",
+  "w": 64,
+  "h": 64,
+  "ink": 4068,
+  "bbox": [
+   6,
+   3,
+   120,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.248
+ },
+ {
+  "name": "colourPalette3",
+  "w": 24,
+  "h": 24,
+  "ink": 3522,
+  "bbox": [
+   10,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.215
+ },
+ {
+  "name": "cup",
+  "w": 64,
+  "h": 64,
+  "ink": 4083,
+  "bbox": [
+   8,
+   3,
+   119,
+   124
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.249
+ },
+ {
+  "name": "flower2",
+  "w": 24,
+  "h": 24,
+  "ink": 3615,
+  "bbox": [
+   11,
+   10,
+   117,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.221
+ },
+ {
+  "name": "gamePadModern1",
+  "w": 24,
+  "h": 24,
+  "ink": 3489,
+  "bbox": [
+   9,
+   24,
+   118,
+   103
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.213
+ },
+ {
+  "name": "road",
+  "w": 64,
+  "h": 64,
+  "ink": 5996,
+  "bbox": [
+   1,
+   12,
+   126,
+   115
+  ],
+  "edgeTouch": true,
+  "fillRatio": 0.366
+ },
+ {
+  "name": "route1",
+  "w": 25,
+  "h": 25,
+  "ink": 3300,
+  "bbox": [
+   11,
+   11,
+   114,
+   114
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.201
+ },
+ {
+  "name": "shirt1",
+  "w": 24,
+  "h": 24,
+  "ink": 3270,
+  "bbox": [
+   8,
+   10,
+   119,
+   117
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.2
+ },
+ {
+  "name": "trophy1",
+  "w": 24,
+  "h": 24,
+  "ink": 3622,
+  "bbox": [
+   17,
+   17,
+   110,
+   110
+  ],
+  "edgeTouch": false,
+  "fillRatio": 0.221
+ }
+]

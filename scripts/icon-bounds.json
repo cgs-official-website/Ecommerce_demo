@@ -1,0 +1,1328 @@
+{
+ "addFiles": {
+  "minX": 7.88,
+  "minY": 1.75,
+  "maxX": 56,
+  "maxY": 62.38
+ },
+ "alarmClock": {
+  "minX": 4.38,
+  "minY": 1.75,
+  "maxX": 59.38,
+  "maxY": 62.25
+ },
+ "amazonPay": {
+  "minX": 2,
+  "minY": 6.5,
+  "maxX": 21.88,
+  "maxY": 17.5
+ },
+ "android": {
+  "minX": 2,
+  "minY": 6.38,
+  "maxX": 21.88,
+  "maxY": 17.63
+ },
+ "appleMusic": {
+  "minX": 3,
+  "minY": 3,
+  "maxX": 20.88,
+  "maxY": 20.88
+ },
+ "applePay": {
+  "minX": 2,
+  "minY": 7.38,
+  "maxX": 21.88,
+  "maxY": 16.63
+ },
+ "appStore": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "archive": {
+  "minX": 1.75,
+  "minY": 4.25,
+  "maxX": 62.13,
+  "maxY": 59.63
+ },
+ "arcBrowser": {
+  "minX": 2,
+  "minY": 3.63,
+  "maxX": 21.88,
+  "maxY": 20.25
+ },
+ "arrowAllDirection": {
+  "minX": 2.38,
+  "minY": 2.5,
+  "maxX": 22.25,
+  "maxY": 22.38
+ },
+ "arrowDown": {
+  "minX": 8.75,
+  "minY": 5.75,
+  "maxX": 55.25,
+  "maxY": 58.13
+ },
+ "arrowLeft": {
+  "minX": 3.63,
+  "minY": 5.75,
+  "maxX": 21,
+  "maxY": 19.13
+ },
+ "arrowRight": {
+  "minX": 3.63,
+  "minY": 5.75,
+  "maxX": 21,
+  "maxY": 19.13
+ },
+ "arrowUp": {
+  "minX": 8.75,
+  "minY": 5.75,
+  "maxX": 55.25,
+  "maxY": 58.13
+ },
+ "badgeDecagramPercent": {
+  "minX": 2.13,
+  "minY": 1.88,
+  "maxX": 21.63,
+  "maxY": 22.13
+ },
+ "barChartDollar": {
+  "minX": 3.25,
+  "minY": 2,
+  "maxX": 20.63,
+  "maxY": 20.63
+ },
+ "basketShopping3": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 20.63
+ },
+ "behance": {
+  "minX": 2,
+  "minY": 5.75,
+  "maxX": 21.88,
+  "maxY": 18.25
+ },
+ "behanceOriginal": {
+  "minX": 1,
+  "minY": 12.38,
+  "maxX": 62.88,
+  "maxY": 51.38
+ },
+ "bell1": {
+  "minX": 3.63,
+  "minY": 2,
+  "maxX": 20.25,
+  "maxY": 22
+ },
+ "bitbucket": {
+  "minX": 3.38,
+  "minY": 2,
+  "maxX": 20.63,
+  "maxY": 21.88
+ },
+ "bookmark": {
+  "minX": 12,
+  "minY": 1.75,
+  "maxX": 52,
+  "maxY": 62.25
+ },
+ "bookmark1": {
+  "minX": 5,
+  "minY": 2.25,
+  "maxX": 19.88,
+  "maxY": 22.13
+ },
+ "book1": {
+  "minX": 4.5,
+  "minY": 2,
+  "maxX": 19.38,
+  "maxY": 21.88
+ },
+ "boxClosed": {
+  "minX": 3.25,
+  "minY": 3.88,
+  "maxX": 20.63,
+  "maxY": 21.25
+ },
+ "boxGift1": {
+  "minX": 3.88,
+  "minY": 2,
+  "maxX": 21.38,
+  "maxY": 21.13
+ },
+ "briefcase": {
+  "minX": 1.75,
+  "minY": 2.38,
+  "maxX": 62.25,
+  "maxY": 61.5
+ },
+ "calendar": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.25,
+  "maxY": 62.25
+ },
+ "calendarDays": {
+  "minX": 3.25,
+  "minY": 2,
+  "maxX": 20.63,
+  "maxY": 21.13
+ },
+ "camera": {
+  "minX": 1.75,
+  "minY": 10.25,
+  "maxX": 62.13,
+  "maxY": 53.75
+ },
+ "cart": {
+  "minX": 3.5,
+  "minY": 1.75,
+  "maxX": 60.25,
+  "maxY": 62.13
+ },
+ "cartFull": {
+  "minX": 3.5,
+  "minY": 1.75,
+  "maxX": 60.25,
+  "maxY": 62.13
+ },
+ "car2": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 19.38
+ },
+ "certificate": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.25,
+  "maxY": 62.25
+ },
+ "chatBubble2": {
+  "minX": 4.75,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "checkmark": {
+  "minX": 2.75,
+  "minY": 12.75,
+  "maxX": 61.25,
+  "maxY": 51.13
+ },
+ "checkmarkCircle": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.25,
+  "maxY": 62.25
+ },
+ "checkBox": {
+  "minX": 1.75,
+  "minY": 5.38,
+  "maxX": 62.25,
+  "maxY": 58.5
+ },
+ "chevronDown": {
+  "minX": 5.38,
+  "minY": 8.88,
+  "maxX": 19.25,
+  "maxY": 16.5
+ },
+ "chevronLeft": {
+  "minX": 7.75,
+  "minY": 5,
+  "maxX": 15.38,
+  "maxY": 18.88
+ },
+ "chevronRight": {
+  "minX": 18.38,
+  "minY": 6.75,
+  "maxX": 45.5,
+  "maxY": 57.25
+ },
+ "chevronUp": {
+  "minX": 5.38,
+  "minY": 7.38,
+  "maxX": 19.25,
+  "maxY": 15
+ },
+ "chrome": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "circleMinus": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.38,
+  "maxY": 62.25
+ },
+ "circlePlus": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.38,
+  "maxY": 62.25
+ },
+ "clipboard": {
+  "minX": 4.5,
+  "minY": 2,
+  "maxX": 19.5,
+  "maxY": 21.88
+ },
+ "close": {
+  "minX": 3.75,
+  "minY": 3.75,
+  "maxX": 60.25,
+  "maxY": 60.25
+ },
+ "cog": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.38,
+  "maxY": 62.38
+ },
+ "comments": {
+  "minX": 1.75,
+  "minY": 7.88,
+  "maxX": 62.25,
+  "maxY": 56
+ },
+ "comment1": {
+  "minX": 2.5,
+  "minY": 2.63,
+  "maxX": 21.38,
+  "maxY": 21.5
+ },
+ "compass": {
+  "minX": 7.63,
+  "minY": 1.75,
+  "maxX": 56.38,
+  "maxY": 62.25
+ },
+ "creditCards": {
+  "minX": 1.75,
+  "minY": 6.63,
+  "maxX": 62.13,
+  "maxY": 57.13
+ },
+ "crown": {
+  "minX": 1.63,
+  "minY": 5,
+  "maxX": 62.13,
+  "maxY": 58.88
+ },
+ "crown3": {
+  "minX": 2,
+  "minY": 3.75,
+  "maxX": 21.88,
+  "maxY": 19.38
+ },
+ "discord": {
+  "minX": 2,
+  "minY": 4.25,
+  "maxX": 21.88,
+  "maxY": 19.63
+ },
+ "discordChat": {
+  "minX": 3.25,
+  "minY": 2,
+  "maxX": 20.63,
+  "maxY": 21.88
+ },
+ "display": {
+  "minX": 1.75,
+  "minY": 9.38,
+  "maxX": 62.38,
+  "maxY": 54.63
+ },
+ "dress": {
+  "minX": 4,
+  "minY": 2,
+  "maxX": 20,
+  "maxY": 21.88
+ },
+ "dollar": {
+  "minX": 7.5,
+  "minY": 2.25,
+  "maxX": 17,
+  "maxY": 22.13
+ },
+ "download": {
+  "minX": 1.75,
+  "minY": 2.75,
+  "maxX": 62.13,
+  "maxY": 61.25
+ },
+ "dribbble": {
+  "minX": 2,
+  "minY": 9.63,
+  "maxX": 21.88,
+  "maxY": 14.38
+ },
+ "dumbbell": {
+  "minX": 0.75,
+  "minY": 22.38,
+  "maxX": 63.13,
+  "maxY": 41.5
+ },
+ "shoe": {
+  "minX": 2.63,
+  "minY": 3.38,
+  "maxX": 21.75,
+  "maxY": 21.38
+ },
+ "sofa": {
+  "minX": 3,
+  "minY": 3,
+  "maxX": 20.88,
+  "maxY": 20.88
+ },
+ "dashboard": {
+  "minX": 3.38,
+  "minY": 3.25,
+  "maxX": 20.75,
+  "maxY": 20.63
+ },
+ "pieChart2": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "emptyFile": {
+  "minX": 8.38,
+  "minY": 1.75,
+  "maxX": 55.38,
+  "maxY": 62.38
+ },
+ "envelope": {
+  "minX": 1.75,
+  "minY": 9.63,
+  "maxX": 62.25,
+  "maxY": 54.5
+ },
+ "envelope1": {
+  "minX": 2,
+  "minY": 4.5,
+  "maxX": 21.88,
+  "maxY": 19.38
+ },
+ "exit": {
+  "minX": 3.63,
+  "minY": 2.5,
+  "maxX": 19.75,
+  "maxY": 22.38
+ },
+ "expandArrow1": {
+  "minX": 3.63,
+  "minY": 3.25,
+  "maxX": 21,
+  "maxY": 20.63
+ },
+ "eye": {
+  "minX": 2,
+  "minY": 4.5,
+  "maxX": 22,
+  "maxY": 19.38
+ },
+ "facebook": {
+  "minX": 2,
+  "minY": 2.5,
+  "maxX": 21.88,
+  "maxY": 22.38
+ },
+ "facebookFill": {
+  "minX": 13.75,
+  "minY": 1,
+  "maxX": 49.88,
+  "maxY": 62.88
+ },
+ "fileQuestion": {
+  "minX": 4.5,
+  "minY": 2,
+  "maxX": 19.75,
+  "maxY": 21.88
+ },
+ "firefoxOriginal": {
+  "minX": 1.75,
+  "minY": 1.13,
+  "maxX": 62,
+  "maxY": 62.88
+ },
+ "flag": {
+  "minX": 11.75,
+  "minY": 1.75,
+  "maxX": 52.13,
+  "maxY": 62.25
+ },
+ "folder": {
+  "minX": 1.75,
+  "minY": 6.5,
+  "maxX": 62.25,
+  "maxY": 57.5
+ },
+ "game": {
+  "minX": 1.75,
+  "minY": 4.25,
+  "maxX": 62.38,
+  "maxY": 59.75
+ },
+ "gear1": {
+  "minX": 2.25,
+  "minY": 2.63,
+  "maxX": 21.63,
+  "maxY": 22.5
+ },
+ "gemini": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "gift": {
+  "minX": 4.63,
+  "minY": 1.88,
+  "maxX": 59.38,
+  "maxY": 62.25
+ },
+ "github": {
+  "minX": 2,
+  "minY": 2.25,
+  "maxX": 21.88,
+  "maxY": 21.63
+ },
+ "githubOriginal": {
+  "minX": 1,
+  "minY": 1.75,
+  "maxX": 62.88,
+  "maxY": 62.13
+ },
+ "globe1": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "googlePay": {
+  "minX": 2.13,
+  "minY": 8,
+  "maxX": 21.88,
+  "maxY": 15.88
+ },
+ "grid": {
+  "minX": 1.75,
+  "minY": 5.13,
+  "maxX": 62.13,
+  "maxY": 58.38
+ },
+ "headphone": {
+  "minX": 1.75,
+  "minY": 9.25,
+  "maxX": 62.25,
+  "maxY": 54.63
+ },
+ "headphone1": {
+  "minX": 3.25,
+  "minY": 3.25,
+  "maxX": 20.63,
+  "maxY": 19.38
+ },
+ "heart": {
+  "minX": 2,
+  "minY": 3.13,
+  "maxX": 21.88,
+  "maxY": 20.25
+ },
+ "heartFill": {
+  "minX": 3,
+  "minY": 6.38,
+  "maxX": 60.88,
+  "maxY": 57.5
+ },
+ "help": {
+  "minX": 18,
+  "minY": 3.75,
+  "maxX": 45.88,
+  "maxY": 60.25
+ },
+ "home": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.13,
+  "maxY": 62.25
+ },
+ "home2": {
+  "minX": 3.25,
+  "minY": 3.25,
+  "maxX": 20.63,
+  "maxY": 20.63
+ },
+ "hospital": {
+  "minX": 6.75,
+  "minY": 1.75,
+  "maxX": 57.13,
+  "maxY": 62.25
+ },
+ "hourglass": {
+  "minX": 3.25,
+  "minY": 3.25,
+  "maxX": 20.63,
+  "maxY": 20.63
+ },
+ "idCard": {
+  "minX": 2,
+  "minY": 4.5,
+  "maxX": 21.88,
+  "maxY": 19.38
+ },
+ "inbox": {
+  "minX": 1.75,
+  "minY": 5.25,
+  "maxX": 62.13,
+  "maxY": 58.75
+ },
+ "info": {
+  "minX": 10.13,
+  "minY": 7.63,
+  "maxX": 13,
+  "maxY": 19.63
+ },
+ "information": {
+  "minX": 21.38,
+  "minY": 5.75,
+  "maxX": 42.75,
+  "maxY": 60.5
+ },
+ "instagram": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "instagramFill": {
+  "minX": 1,
+  "minY": 1,
+  "maxX": 62.88,
+  "maxY": 62.88
+ },
+ "key1": {
+  "minX": 4,
+  "minY": 3.25,
+  "maxX": 19.88,
+  "maxY": 20.63
+ },
+ "labelDollar2": {
+  "minX": 4.5,
+  "minY": 1.13,
+  "maxX": 19.38,
+  "maxY": 21.88
+ },
+ "laptop": {
+  "minX": 1.63,
+  "minY": 6.13,
+  "maxX": 62.25,
+  "maxY": 57.88
+ },
+ "laptop2": {
+  "minX": 2,
+  "minY": 4.5,
+  "maxX": 21.88,
+  "maxY": 19.38
+ },
+ "laptopPhone": {
+  "minX": 2.38,
+  "minY": 3.25,
+  "maxX": 20.63,
+  "maxY": 21.88
+ },
+ "leaf": {
+  "minX": 1.75,
+  "minY": 2,
+  "maxX": 62.25,
+  "maxY": 61.88
+ },
+ "license": {
+  "minX": 1.75,
+  "minY": 11,
+  "maxX": 62.25,
+  "maxY": 52.88
+ },
+ "line": {
+  "minX": 2,
+  "minY": 2.5,
+  "maxX": 21.88,
+  "maxY": 21.5
+ },
+ "link": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62,
+  "maxY": 62.13
+ },
+ "linkedin": {
+  "minX": 3,
+  "minY": 3,
+  "maxX": 20.88,
+  "maxY": 20.88
+ },
+ "linkedinOriginal": {
+  "minX": 1.13,
+  "minY": 1,
+  "maxX": 62.75,
+  "maxY": 62.88
+ },
+ "list": {
+  "minX": 3.5,
+  "minY": 9.5,
+  "maxX": 62.88,
+  "maxY": 54.38
+ },
+ "locationArrowRight": {
+  "minX": 3.13,
+  "minY": 3.38,
+  "maxX": 21.63,
+  "maxY": 21.75
+ },
+ "lock": {
+  "minX": 6.75,
+  "minY": 2.25,
+  "maxX": 57.25,
+  "maxY": 61.63
+ },
+ "map": {
+  "minX": 1.75,
+  "minY": 4.63,
+  "maxX": 62.38,
+  "maxY": 59.38
+ },
+ "mapPin5": {
+  "minX": 7.13,
+  "minY": 2.88,
+  "maxX": 17.75,
+  "maxY": 22.75
+ },
+ "mastercard": {
+  "minX": 2,
+  "minY": 6.13,
+  "maxX": 21.88,
+  "maxY": 17.88
+ },
+ "medium": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "menu": {
+  "minX": 1.75,
+  "minY": 12.63,
+  "maxX": 62.25,
+  "maxY": 51.38
+ },
+ "menuHamburger1": {
+  "minX": 3.63,
+  "minY": 5.25,
+  "maxX": 21,
+  "maxY": 18.63
+ },
+ "message2Question": {
+  "minX": 2.5,
+  "minY": 3.75,
+  "maxX": 21.38,
+  "maxY": 22.38
+ },
+ "microsoft": {
+  "minX": 3,
+  "minY": 3,
+  "maxX": 20.88,
+  "maxY": 20.88
+ },
+ "minus": {
+  "minX": 5.25,
+  "minY": 11.25,
+  "maxX": 18.63,
+  "maxY": 12.63
+ },
+ "minusCircle": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "mobile": {
+  "minX": 13.25,
+  "minY": 1.75,
+  "maxX": 50.75,
+  "maxY": 62.38
+ },
+ "moneyLocation": {
+  "minX": 6.5,
+  "minY": 1.38,
+  "maxX": 57.38,
+  "maxY": 61.88
+ },
+ "moneyProtection": {
+  "minX": 6.75,
+  "minY": 1.75,
+  "maxX": 57.13,
+  "maxY": 62.25
+ },
+ "monitor": {
+  "minX": 2,
+  "minY": 4.13,
+  "maxX": 21.88,
+  "maxY": 19.75
+ },
+ "moonHalfRight5": {
+  "minX": 2.38,
+  "minY": 2.75,
+  "maxX": 22,
+  "maxY": 22.38
+ },
+ "more": {
+  "minX": 0.75,
+  "minY": 24.5,
+  "maxX": 63.13,
+  "maxY": 39.38
+ },
+ "moreAlt": {
+  "minX": 2.88,
+  "minY": 24,
+  "maxX": 61,
+  "maxY": 39.88
+ },
+ "music": {
+  "minX": 2.5,
+  "minY": 3.25,
+  "maxX": 21.13,
+  "maxY": 19.38
+ },
+ "notebook1": {
+  "minX": 2.5,
+  "minY": 2,
+  "maxX": 19.38,
+  "maxY": 21.88
+ },
+ "package": {
+  "minX": 1.75,
+  "minY": 2.88,
+  "maxX": 62.25,
+  "maxY": 61
+ },
+ "paperclip": {
+  "minX": 14.5,
+  "minY": 1.75,
+  "maxX": 49.63,
+  "maxY": 62.25
+ },
+ "paypal": {
+  "minX": 3.63,
+  "minY": 2,
+  "maxX": 20.38,
+  "maxY": 21.88
+ },
+ "pencil": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.25,
+  "maxY": 62.13
+ },
+ "phone": {
+  "minX": 5.75,
+  "minY": 2,
+  "maxX": 18.13,
+  "maxY": 21.88
+ },
+ "phoneSet": {
+  "minX": 3.75,
+  "minY": 1.75,
+  "maxX": 60.13,
+  "maxY": 62.13
+ },
+ "pinterest": {
+  "minX": 2.25,
+  "minY": 2,
+  "maxX": 21.63,
+  "maxY": 21.88
+ },
+ "plus": {
+  "minX": 5.25,
+  "minY": 5.25,
+  "maxX": 18.63,
+  "maxY": 18.63
+ },
+ "plusCircle": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "printer": {
+  "minX": 3.25,
+  "minY": 3.25,
+  "maxX": 20.63,
+  "maxY": 20.63
+ },
+ "questionCircle": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.25,
+  "maxY": 62.25
+ },
+ "questionMarkCircle": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "reddit": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "refreshCircle1Clockwise": {
+  "minX": 1.25,
+  "minY": 2.5,
+  "maxX": 23.25,
+  "maxY": 21.38
+ },
+ "removeFile": {
+  "minX": 8.38,
+  "minY": 1.75,
+  "maxX": 55.38,
+  "maxY": 62.38
+ },
+ "restaurant": {
+  "minX": 4.25,
+  "minY": 1.75,
+  "maxX": 59.63,
+  "maxY": 62.38
+ },
+ "rupee": {
+  "minX": 5.88,
+  "minY": 3.5,
+  "maxX": 18.5,
+  "maxY": 20.88
+ },
+ "save": {
+  "minX": 4.25,
+  "minY": 1.75,
+  "maxX": 59.63,
+  "maxY": 62
+ },
+ "search": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.25,
+  "maxY": 62.25
+ },
+ "serviceBell1": {
+  "minX": 2,
+  "minY": 4.5,
+  "maxX": 21.88,
+  "maxY": 19.38
+ },
+ "share2": {
+  "minX": 3.63,
+  "minY": 3.13,
+  "maxX": 21.88,
+  "maxY": 20.88
+ },
+ "shareAlt": {
+  "minX": 2.75,
+  "minY": 1.63,
+  "maxX": 61.13,
+  "maxY": 62.13
+ },
+ "shield2Check": {
+  "minX": 3.25,
+  "minY": 2.13,
+  "maxX": 20.75,
+  "maxY": 21.75
+ },
+ "shoppingBasket": {
+  "minX": 4.25,
+  "minY": 1.75,
+  "maxX": 59.63,
+  "maxY": 62.25
+ },
+ "signal": {
+  "minX": 0.75,
+  "minY": 8.63,
+  "maxX": 63.13,
+  "maxY": 55.38
+ },
+ "signalApp": {
+  "minX": 2.13,
+  "minY": 2,
+  "maxX": 21.75,
+  "maxY": 21.88
+ },
+ "signPostLeft": {
+  "minX": 2.38,
+  "minY": 2.63,
+  "maxX": 22.38,
+  "maxY": 22.5
+ },
+ "skype": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "slack": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "slidersHorizontalSquare2": {
+  "minX": 3.63,
+  "minY": 3.25,
+  "maxX": 21,
+  "maxY": 20.63
+ },
+ "snapchat": {
+  "minX": 2,
+  "minY": 2.13,
+  "maxX": 21.88,
+  "maxY": 21.75
+ },
+ "sortAlphaAsc": {
+  "minX": 7.38,
+  "minY": 1.75,
+  "maxX": 56.25,
+  "maxY": 62.13
+ },
+ "sortAmountAsc": {
+  "minX": 1.63,
+  "minY": 6.75,
+  "maxX": 62.25,
+  "maxY": 57
+ },
+ "spinnerArrow": {
+  "minX": 4.5,
+  "minY": 1.75,
+  "maxX": 59.38,
+  "maxY": 62.25
+ },
+ "spotify": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "spotifyOriginal": {
+  "minX": 1,
+  "minY": 1,
+  "maxX": 62.88,
+  "maxY": 62.88
+ },
+ "starEmpty": {
+  "minX": 0.75,
+  "minY": 3,
+  "maxX": 63.13,
+  "maxY": 60.88
+ },
+ "starFat": {
+  "minX": 2.13,
+  "minY": 2.13,
+  "maxX": 21.88,
+  "maxY": 21
+ },
+ "starFill": {
+  "minX": 3.13,
+  "minY": 3,
+  "maxX": 60.88,
+  "maxY": 60.88
+ },
+ "starHalf": {
+  "minX": 1.75,
+  "minY": 4.25,
+  "maxX": 62.25,
+  "maxY": 59.63
+ },
+ "stopwatch": {
+  "minX": 3.25,
+  "minY": 2,
+  "maxX": 20.63,
+  "maxY": 21.88
+ },
+ "sun": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.25,
+  "maxY": 62.25
+ },
+ "tag": {
+  "minX": 6.25,
+  "minY": 0.75,
+  "maxX": 57.5,
+  "maxY": 63
+ },
+ "telegram": {
+  "minX": 2,
+  "minY": 3.63,
+  "maxX": 21.88,
+  "maxY": 20.25
+ },
+ "telegramOriginal": {
+  "minX": 1,
+  "minY": 6.13,
+  "maxX": 62.88,
+  "maxY": 57.88
+ },
+ "textFormatRemove": {
+  "minX": 2.5,
+  "minY": 4.5,
+  "maxX": 22.5,
+  "maxY": 19.5
+ },
+ "thumbsDown": {
+  "minX": 1.75,
+  "minY": 3.38,
+  "maxX": 62.25,
+  "maxY": 60.5
+ },
+ "thumbsUp": {
+  "minX": 1.75,
+  "minY": 3.38,
+  "maxX": 62.13,
+  "maxY": 60.5
+ },
+ "ticket": {
+  "minX": 1.75,
+  "minY": 11.88,
+  "maxX": 62.25,
+  "maxY": 52
+ },
+ "tiktok": {
+  "minX": 3.38,
+  "minY": 2,
+  "maxX": 20.63,
+  "maxY": 21.88
+ },
+ "timer": {
+  "minX": 6.75,
+  "minY": 1.75,
+  "maxX": 57.13,
+  "maxY": 62.25
+ },
+ "trash3": {
+  "minX": 3.25,
+  "minY": 2,
+  "maxX": 20.63,
+  "maxY": 21.88
+ },
+ "truckDelivery1": {
+  "minX": 2,
+  "minY": 3.25,
+  "maxX": 22.63,
+  "maxY": 20.63
+ },
+ "twitch": {
+  "minX": 2.5,
+  "minY": 2,
+  "maxX": 21.5,
+  "maxY": 21.88
+ },
+ "twitter": {
+  "minX": 1.75,
+  "minY": 7.25,
+  "maxX": 62.13,
+  "maxY": 56.75
+ },
+ "twitterFill": {
+  "minX": 1.13,
+  "minY": 6.5,
+  "maxX": 62.88,
+  "maxY": 57.5
+ },
+ "tShirt": {
+  "minX": 1.75,
+  "minY": 5.5,
+  "maxX": 62.38,
+  "maxY": 58.5
+ },
+ "unlink": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62,
+  "maxY": 62
+ },
+ "upload": {
+  "minX": 1.75,
+  "minY": 2.75,
+  "maxX": 62.13,
+  "maxY": 61.25
+ },
+ "user": {
+  "minX": 1.75,
+  "minY": 6.75,
+  "maxX": 62.13,
+  "maxY": 57.13
+ },
+ "users": {
+  "minX": 1.75,
+  "minY": 12,
+  "maxX": 62.13,
+  "maxY": 52
+ },
+ "video": {
+  "minX": 1.75,
+  "minY": 10.25,
+  "maxX": 62.13,
+  "maxY": 53.63
+ },
+ "vimeo": {
+  "minX": 2,
+  "minY": 3.25,
+  "maxX": 21.88,
+  "maxY": 20.63
+ },
+ "visa": {
+  "minX": 2,
+  "minY": 8.75,
+  "maxX": 21.88,
+  "maxY": 15.13
+ },
+ "wallet": {
+  "minX": 1,
+  "minY": 7.88,
+  "maxX": 61.75,
+  "maxY": 55.38
+ },
+ "warning": {
+  "minX": 1.75,
+  "minY": 8.63,
+  "maxX": 62.13,
+  "maxY": 55.38
+ },
+ "watchBeat1": {
+  "minX": 4.5,
+  "minY": 2,
+  "maxX": 19.38,
+  "maxY": 21.88
+ },
+ "wechat": {
+  "minX": 2,
+  "minY": 3.88,
+  "maxX": 21.88,
+  "maxY": 20
+ },
+ "whatsapp": {
+  "minX": 2.13,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "windows": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 21.88,
+  "maxY": 21.88
+ },
+ "world": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62.25,
+  "maxY": 62.13
+ },
+ "youtube": {
+  "minX": 2,
+  "minY": 5,
+  "maxX": 21.88,
+  "maxY": 18.88
+ },
+ "zoom": {
+  "minX": 2,
+  "minY": 6.63,
+  "maxX": 21.88,
+  "maxY": 17.38
+ },
+ "bike": {
+  "minX": 2,
+  "minY": 3.25,
+  "maxX": 21.88,
+  "maxY": 19.38
+ },
+ "bulb4": {
+  "minX": 1.75,
+  "minY": 2,
+  "maxX": 23.13,
+  "maxY": 21.88
+ },
+ "brush2": {
+  "minX": 2,
+  "minY": 3.13,
+  "maxX": 22,
+  "maxY": 20.75
+ },
+ "basketball": {
+  "minX": 1.75,
+  "minY": 1.75,
+  "maxX": 62,
+  "maxY": 62.25
+ },
+ "chefHat": {
+  "minX": 3.38,
+  "minY": 1.75,
+  "maxX": 60.38,
+  "maxY": 62.13
+ },
+ "colourPalette3": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 22,
+  "maxY": 21.88
+ },
+ "cup": {
+  "minX": 4.25,
+  "minY": 1.75,
+  "maxX": 59.63,
+  "maxY": 62.38
+ },
+ "flower2": {
+  "minX": 2,
+  "minY": 2,
+  "maxX": 22,
+  "maxY": 21.88
+ },
+ "gamePadModern1": {
+  "minX": 1.88,
+  "minY": 4.5,
+  "maxX": 22.13,
+  "maxY": 19.38
+ },
+ "road": {
+  "minX": 0.75,
+  "minY": 6,
+  "maxX": 63.13,
+  "maxY": 57.88
+ },
+ "route1": {
+  "minX": 2.38,
+  "minY": 2.25,
+  "maxX": 22.25,
+  "maxY": 22.25
+ },
+ "shirt1": {
+  "minX": 1.5,
+  "minY": 2,
+  "maxX": 22.38,
+  "maxY": 21.88
+ },
+ "trophy1": {
+  "minX": 3.25,
+  "minY": 3.25,
+  "maxX": 20.63,
+  "maxY": 20.63
+ }
+}

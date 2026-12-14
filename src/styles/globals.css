@@ -1,0 +1,388 @@
+@import 'tailwindcss';
+
+/* ==========================================================================
+   E-Commerce Design System — Golden Taupe
+   Single source of truth: CSS custom properties + semantic Tailwind tokens.
+   Never hardcode colours in components.
+   ========================================================================== */
+
+@theme inline {
+  /* Typography — Mulish only */
+  --font-sans: 'Mulish Variable', 'Mulish', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'Courier New', monospace;
+
+  /* Approved immutable brand tokens */
+  --color-brand-gold: #d4af37;
+  --color-brand-olive: #bdb76b;
+  --color-brand-cream: #fdfbd4;
+  --color-brand-copper: #ce8946;
+
+  /* Semantic tokens (light theme defaults; .dark overrides below) */
+  --color-background: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-foreground: var(--fg);
+  --color-foreground-secondary: var(--fg-secondary);
+  --color-foreground-muted: var(--fg-muted);
+  --color-foreground-inverse: var(--fg-inverse);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-active: var(--primary-active);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-subtle: var(--primary-subtle);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-highlight: var(--highlight);
+  --color-highlight-foreground: var(--highlight-foreground);
+  --color-ring: var(--ring);
+  --color-overlay: var(--overlay);
+  --color-skeleton: var(--skeleton);
+  --color-skeleton-highlight: var(--skeleton-highlight);
+
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-success-subtle: var(--success-subtle);
+  --color-error: var(--error);
+  --color-error-foreground: var(--error-foreground);
+  --color-error-subtle: var(--error-subtle);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-warning-subtle: var(--warning-subtle);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-info-subtle: var(--info-subtle);
+
+  --color-discount: var(--discount);
+  --color-discount-foreground: var(--discount-foreground);
+  --color-discount-subtle: var(--discount-subtle);
+  --color-price: var(--price);
+
+  /* Radius scale (moderate) */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-full: 9999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgb(28 27 23 / 0.06);
+  --shadow-sm: 0 1px 3px rgb(28 27 23 / 0.08), 0 1px 2px rgb(28 27 23 / 0.04);
+  --shadow-md: 0 4px 12px rgb(28 27 23 / 0.1), 0 2px 4px rgb(28 27 23 / 0.06);
+  --shadow-lg: 0 12px 32px rgb(28 27 23 / 0.14), 0 4px 8px rgb(28 27 23 / 0.08);
+  --shadow-xl: 0 24px 64px rgb(28 27 23 / 0.18), 0 8px 16px rgb(28 27 23 / 0.1);
+  --shadow-pop: 0 8px 24px rgb(28 27 23 / 0.16);
+
+  /* Spacing scale (4px base) — Tailwind defaults already cover; alias key ones */
+  --spacing-page-x: clamp(16px, 4vw, 40px);
+  --spacing-section: clamp(40px, 6vw, 80px);
+
+  /* Layout */
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1280px;
+  --container-2xl: 1536px;
+
+  /* Z-index layers */
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+
+  /* Motion */
+  --duration-micro: 120ms;
+  --duration-standard: 220ms;
+  --duration-overlay: 320ms;
+  --duration-page: 420ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasized: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+:root {
+  color-scheme: light;
+
+  /* Light theme — Golden Taupe */
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --surface-sunken: #f3f1ea;
+  --fg: #1c1b17;
+  --fg-secondary: #55534a;
+  --fg-muted: #8a877c;
+  --fg-inverse: #faf9f6;
+
+  --border: #e7e3d8;
+  --border-strong: #d5d0c2;
+
+  --primary: #d4af37;
+  --primary-hover: #c39f2e;
+  --primary-active: #b08d24;
+  --primary-foreground: #1c1b17;
+  --primary-subtle: #f7f2dd;
+
+  --secondary: #bdb76b;
+  --secondary-foreground: #1c1b17;
+  --accent: #ce8946;
+  --accent-foreground: #1c1b17;
+  --highlight: #fdfbd4;
+  --highlight-foreground: #4a4413;
+
+  --ring: #8a6d1f;
+  --overlay: rgb(28 27 23 / 0.5);
+  --skeleton: #ece9df;
+  --skeleton-highlight: #f6f4ec;
+
+  --success: #15803d;
+  --success-foreground: #ffffff;
+  --success-subtle: #e6f4ea;
+  --error: #b91c1c;
+  --error-foreground: #ffffff;
+  --error-subtle: #f9e9e9;
+  --warning: #b45309;
+  --warning-foreground: #ffffff;
+  --warning-subtle: #faf0e0;
+  --info: #1d4ed8;
+  --info-foreground: #ffffff;
+  --info-subtle: #e8eefb;
+
+  --discount: #b91c1c;
+  --discount-foreground: #ffffff;
+  --discount-subtle: #f9e9e9;
+  --price: #1c1b17;
+
+  /* Dark-theme shadow tint (also used in .dark) */
+  --shadow-color: rgb(0 0 0 / 0.5);
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* Dark theme */
+  --bg: #141310;
+  --surface: #201f1a;
+  --surface-elevated: #28271f;
+  --surface-sunken: #1a1915;
+  --fg: #f5f3ea;
+  --fg-secondary: #b8b4a4;
+  --fg-muted: #8d897a;
+  --fg-inverse: #141310;
+
+  --border: #38362d;
+  --border-strong: #4a483c;
+
+  --primary: #d4af37;
+  --primary-hover: #e0bc4e;
+  --primary-active: #c9a227;
+  --primary-foreground: #1c1b17;
+  --primary-subtle: #2e2a17;
+
+  --secondary: #bdb76b;
+  --secondary-foreground: #141310;
+  --accent: #ce8946;
+  --accent-foreground: #141310;
+  --highlight: #33301a;
+  --highlight-foreground: #efe9c8;
+
+  --ring: #e3c565;
+  --overlay: rgb(0 0 0 / 0.6);
+  --skeleton: #2c2b24;
+  --skeleton-highlight: #38372d;
+
+  --success: #4ade80;
+  --success-foreground: #0d2817;
+  --success-subtle: #14301f;
+  --error: #f87171;
+  --error-foreground: #2b0d0d;
+  --error-subtle: #3a1717;
+  --warning: #fbbf24;
+  --warning-foreground: #2b1d05;
+  --warning-subtle: #3a2a12;
+  --info: #93c5fd;
+  --info-foreground: #0d1f3c;
+  --info-subtle: #16233f;
+
+  --discount: #f87171;
+  --discount-foreground: #2b0d0d;
+  --discount-subtle: #3a1717;
+  --price: #f5f3ea;
+}
+
+/* ==========================================================================
+   Base styles
+   ========================================================================== */
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    border-color: var(--border);
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-size: 16px;
+    line-height: 1.6;
+    font-feature-settings: 'tnum' 1, 'cv05' 1;
+    overflow-x: hidden;
+  }
+
+  /* Ensure native controls inherit typography + theme */
+  button,
+  input,
+  select,
+  textarea,
+  optgroup {
+    font: inherit;
+    color: inherit;
+  }
+
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: var(--radius-xs);
+  }
+
+  /* Scrollbar (subtle, theme-aware) */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: var(--radius-full);
+    border: 2px solid var(--bg);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--fg-muted);
+  }
+}
+
+/* ==========================================================================
+   Utilities & component classes
+   ========================================================================== */
+
+@utility tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  max-width: var(--container-2xl);
+  margin-inline: auto;
+  padding-inline: var(--spacing-page-x);
+}
+
+/* Skeleton shimmer — respects reduced motion via global rule below */
+@utility skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--skeleton) 25%,
+    var(--skeleton-highlight) 50%,
+    var(--skeleton) 75%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.6s ease-in-out infinite;
+}
+
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@utility animate-fade-in {
+  animation: fade-in var(--duration-standard) var(--ease-standard) both;
+}
+@utility animate-fade-in-up {
+  animation: fade-in-up var(--duration-page) var(--ease-emphasized) both;
+}
+@utility animate-scale-in {
+  animation: scale-in var(--duration-overlay) var(--ease-emphasized) both;
+}
+
+/* Shared form-field styling used by checkout/account pages */
+@layer components {
+  .field-input {
+    @apply flex h-11 w-full rounded-md border border-border-strong bg-surface px-3.5 text-base text-foreground placeholder:text-foreground-muted transition-[border-color,box-shadow] duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50;
+  }
+}
+
+/* ==========================================================================
+   Reduced motion
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
